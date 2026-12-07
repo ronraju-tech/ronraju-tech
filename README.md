@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Ron Raju John</h1>
-<h3 align="center">☁️ Senior DevOps & Platform Engineer · 🛡️ SRE · 🤖 AI-Assisted DevOps · 📊 DataOps</h3>
+<h3 align="center">Senior DevOps & Platform SRE | AWS · Azure · Kubernetes · Helm · IaC (Terraform, Bicep) · CI/CD · Observability · DevSecOps · AI-Assisted DevOps</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/ronrjohn/"><img src="https://img.shields.io/badge/LinkedIn-ronrjohn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
@@ -19,7 +19,6 @@
 - 🗄️ Keep production databases reliable: **MongoDB, PostgreSQL, Azure SQL, Cosmos DB**, with automated backups, restores and HA
 - 💰 Cut cloud spend by **15–25%** through rightsizing, autoscaling, ephemeral environments and tagging
 - 🔐 DevSecOps: **least-privilege IAM**, secrets management, **SAST/SCA gates** on every release, and controls for **SOC 2, HIPAA and ISO 27001**
-- 🔄 Support data engineering teams with dependable infrastructure and deployments on **Azure Data Factory**
 - 🏢 Currently: **Senior DevOps & Platform SRE @ Seosaph Information Technologies** · Previously: **IBM India**
 - 🤝 Work directly with clients in **Agile/Scrum** teams; mentor new grads into DevOps
 - 📍 Based in **Bengaluru, India** 🇮🇳
@@ -74,12 +73,11 @@
 ![CloudWatch](https://img.shields.io/badge/CloudWatch-FF4F8B?style=flat-square&logo=amazoncloudwatch&logoColor=white)
 ![Azure Monitor](https://img.shields.io/badge/Azure%20Monitor-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
 
-### 🗄️ Databases, Data & Scripting
+### 🗄️ Databases & Scripting
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Azure SQL](https://img.shields.io/badge/Azure%20SQL-0078D4?style=flat-square&logo=microsoftsqlserver&logoColor=white)
 ![Cosmos DB](https://img.shields.io/badge/Cosmos%20DB-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
-![Azure Data Factory](https://img.shields.io/badge/Azure%20Data%20Factory-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
@@ -111,7 +109,6 @@
 ## 🌱 Currently Exploring
 
 - 🤖 Deeper **agentic DevOps**: AI agents and MCP servers for incident triage and automated fixes
-- 🌐 Mapping my AWS/Azure skills to **GCP** (GKE, Cloud Run, Cloud Monitoring)
 - 🩹 More **automation & self-healing** for on-call
 
 ---
