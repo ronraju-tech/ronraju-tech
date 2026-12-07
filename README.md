@@ -11,11 +11,11 @@
 
 ## 🚀 About Me
 
-- 🧑‍💻 **8.5+ years** keeping production infrastructure secure and highly available across **AWS, Azure and hybrid** environments, for **SaaS products** and **regulated banking clients**
+- 🧑‍💻 **9+ years** keeping production infrastructure secure and highly available across **AWS, Azure and hybrid** environments, for **SaaS products** and **regulated banking clients**
 - 🏗️ Replace manual provisioning and releases with **Terraform** and **CI/CD** (GitHub Actions, Azure DevOps), so deployments are fast and repeatable
 - ☸️ Run containerized microservices on **Kubernetes (EKS, AKS)** with Docker and Helm, with **GitOps-style** delivery through reviewed pull requests
 - 📟 SRE at heart: **SLOs, alerting, runbooks, L2/L3 on-call, RCA and postmortems** to bring MTTR down
-- 🤖 **AI-assisted DevOps**: AI agents connected to **MCP servers** to resolve incidents, **vibe coding** with **Claude** for Terraform, pipelines and scripts, and every solution **checked against official docs** and **validated** with plans, dry runs and staging deploys
+- 🤖 **Agentic, AI-assisted DevOps & AIOps**: AI agents connected to **MCP servers** for automated triage and AI-assisted RCA, **vibe coding** with **Claude Code** for Terraform, pipelines and scripts, with a **human in the loop** checking every solution against official docs and validating it with plans, dry runs and staging deploys
 - 🗄️ Keep production databases reliable: **MongoDB, PostgreSQL, Azure SQL, Cosmos DB**, with automated backups, restores and HA
 - 💰 Cut cloud spend by **15–25%** through rightsizing, autoscaling, ephemeral environments and tagging
 - 🔐 DevSecOps: **least-privilege IAM**, secrets management, **SAST/SCA gates** on every release, and controls for **SOC 2, HIPAA and ISO 27001**
@@ -43,11 +43,18 @@
 ![AWS CDK](https://img.shields.io/badge/AWS%20CDK-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
 ![Bicep](https://img.shields.io/badge/Bicep%20%2F%20ARM-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
 
-### 🤖 AI-Assisted DevOps
-![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white)
+### 🤖 AI-Assisted DevOps & AIOps
+![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=anthropic&logoColor=white)
+![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-000000?style=flat-square&logo=githubcopilot&logoColor=white)
+![Cursor](https://img.shields.io/badge/Cursor-000000?style=flat-square&logo=cursor&logoColor=white)
 ![MCP](https://img.shields.io/badge/MCP%20servers-111111?style=flat-square&logo=modelcontextprotocol&logoColor=white)
-![AI Agents](https://img.shields.io/badge/AI%20agents%20for%20incidents-6E40C9?style=flat-square)
+![AI Agents](https://img.shields.io/badge/AI%20agents-6E40C9?style=flat-square)
 ![Vibe Coding](https://img.shields.io/badge/Vibe%20coding-FF6F61?style=flat-square)
+
+- **Core:** AI-assisted DevOps, AIOps, agentic DevOps, agentic SDLC, AI-native engineering, AI-augmented operations, platform engineering for AI
+- **Agents & tooling:** AI agents, autonomous agents, multi-agent workflows, agent orchestration; MCP (Model Context Protocol) servers, tool calling, function calling; Claude Code, GitHub Copilot, Cursor; vibe coding, prompt engineering, prompt-driven and spec-driven development
+- **AIOps:** AI-driven incident response, automated triage, AI-assisted RCA, anomaly detection, alert noise reduction and event correlation, predictive alerting, self-healing infrastructure and auto-remediation, toil reduction
+- **Trust & quality:** human-in-the-loop (HITL) validation, doc-grounded answers checked against official documentation
 
 ### 🔄 CI/CD & DevSecOps
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
@@ -97,7 +104,7 @@
 |---|---|
 | 💸 **15–25%** | cloud cost reduction via rightsizing, autoscaling & ephemeral dev environments |
 | ⏱️ **Lower MTTR** | SLO-based alerting in Prometheus, Grafana, CloudWatch & ELK, plus runbooks |
-| 🤖 **AI-assisted ops** | AI agents with MCP servers for faster incident resolution, verified against official docs |
+| 🤖 **AI-assisted ops** | AI agents with MCP servers for automated triage and RCA, human-in-the-loop checks against official docs |
 | 🩹 **Self-healing** | recurring alerts fixed automatically with Azure Automation & Logic Apps runbooks |
 | 🚦 **Secure releases** | every release gated on SAST & SCA results |
 | ☁️ **SaaS in production** | cloud infrastructure and reliability for SaaS products built as microservices |
