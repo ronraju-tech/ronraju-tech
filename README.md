@@ -11,7 +11,7 @@
 
 ## 🚀 About Me
 
-- 🧑‍💻 **9+ years** keeping production infrastructure secure and highly available across **AWS, Azure and hybrid** environments, for **SaaS products** and **regulated banking clients**
+- 🧑‍💻 **9 years** keeping production infrastructure secure and highly available across **AWS, Azure and hybrid** environments, for **SaaS products** and **regulated banking clients**
 - 🏗️ Replace manual provisioning and releases with **Terraform** and **CI/CD** (GitHub Actions, Azure DevOps), so deployments are fast and repeatable
 - ☸️ Run containerized microservices on **Kubernetes (EKS, AKS)** with Docker and Helm, with **GitOps-style** delivery through reviewed pull requests
 - 📟 SRE at heart: **SLOs, alerting, runbooks, L2/L3 on-call, RCA and postmortems** to bring MTTR down
